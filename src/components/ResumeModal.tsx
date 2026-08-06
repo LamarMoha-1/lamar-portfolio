@@ -11,6 +11,7 @@ interface ResumeModalProps {
 
 export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => {
   const [copied, setCopied] = useState(false);
+  const [downloadError, setDownloadError] = useState(false);
 
   if (!isOpen) return null;
 
@@ -20,8 +21,22 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
     setTimeout(() => setCopied(false), 2000);
   };
 
-  const handleDownload = () => {
-    // Generate/trigger file download safely
+  const handleDownload = async () => {
+    // The PDF lives in public/, so confirm it was actually deployed before
+    // triggering a download — otherwise the browser saves the 404 page as a .pdf.
+    try {
+      const response = await fetch(contactData.resumePath, { method: 'HEAD' });
+      const contentType = response.headers.get('content-type') ?? '';
+      if (!response.ok || !contentType.includes('pdf')) {
+        setDownloadError(true);
+        return;
+      }
+    } catch {
+      setDownloadError(true);
+      return;
+    }
+
+    setDownloadError(false);
     const link = document.createElement('a');
     link.href = contactData.resumePath;
     link.download = contactData.resumeFileName;
@@ -110,6 +125,12 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
               {copied ? "Link Copied!" : "Copy Resume Link"}
             </Button>
           </div>
+
+          {downloadError && (
+            <p className="text-xs font-mono text-[#FB923C] bg-[#FB923C]/10 border border-[#FB923C]/30 rounded-lg px-4 py-3">
+              The resume PDF isn't available right now — please reach out by email and I'll send it over.
+            </p>
+          )}
 
         </div>
 
