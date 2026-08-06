@@ -1,0 +1,6 @@
+{
+  "name": "LAMAR Portfolio",
+  "description": "Software Engineering portfolio for Lamar, specializing in Backend Development, Software Architecture, AI-Powered Applications, and Flutter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
