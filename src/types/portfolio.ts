@@ -42,6 +42,7 @@ export interface ProjectData {
     dataFlow: string[];
   };
   hasDetailsModal?: boolean;
+  technicalMatrix?: Array<{ label: string; value: string; note: string }>;
 }
 
 export interface CurrentFocusItem {

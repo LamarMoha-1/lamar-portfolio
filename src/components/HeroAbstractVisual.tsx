@@ -15,8 +15,8 @@ export const HeroAbstractVisual: React.FC = () => {
     },
     {
       id: 2,
-      title: "Flutter Client",
-      tech: "Mobile State Machine",
+      title: "iOS Client",
+      tech: "Swift Mobile App",
       icon: <Smartphone className="w-4 h-4 text-[#FB923C]" />,
       pos: "top-12 right-8 sm:right-12"
     },

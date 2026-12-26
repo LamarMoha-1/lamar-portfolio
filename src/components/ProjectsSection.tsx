@@ -155,7 +155,9 @@ export const ProjectsSection: React.FC = () => {
                           <Activity className="w-4 h-4 text-[#F59E0B]" />
                           TECHNICAL MATRIX
                         </span>
-                        <span className="text-[#22C55E] text-[10px] font-bold">STABLE</span>
+                        {!project.technicalMatrix && (
+                          <span className="text-[#22C55E] text-[10px] font-bold">STABLE</span>
+                        )}
                       </div>
 
                       {isWavea ? (
@@ -174,9 +176,19 @@ export const ProjectsSection: React.FC = () => {
 
                           <div className="p-3 rounded bg-[#0B0B0B] border border-[#2A2A2A]">
                             <div className="text-[10px] text-[#F59E0B] font-bold">CLIENT ENGINE</div>
-                            <div className="text-xs text-[#FFFFFF] font-bold">Flutter Mobile Application</div>
+                            <div className="text-xs text-[#FFFFFF] font-bold">iOS Application (Swift)</div>
                             <div className="text-[10px] text-[#B8B8B8]">Scan Gate & Quality Validation</div>
                           </div>
+                        </div>
+                      ) : project.technicalMatrix ? (
+                        <div className="space-y-3">
+                          {project.technicalMatrix.map((item) => (
+                            <div key={item.label} className="p-3 rounded bg-[#0B0B0B] border border-[#2A2A2A]">
+                              <div className="text-[10px] text-[#FB923C] font-bold">{item.label}</div>
+                              <div className="text-xs text-[#FFFFFF] font-bold">{item.value}</div>
+                              <div className="text-[10px] text-[#B8B8B8]">{item.note}</div>
+                            </div>
+                          ))}
                         </div>
                       ) : (
                         <div className="space-y-3">
@@ -194,10 +206,12 @@ export const ProjectsSection: React.FC = () => {
                         </div>
                       )}
 
-                      <div className="pt-2 text-[10px] text-[#B8B8B8] flex items-center justify-between">
-                        <span>Architecture Verified</span>
-                        <span className="text-[#F59E0B]">2026 Release</span>
-                      </div>
+                      {!project.technicalMatrix && (
+                        <div className="pt-2 text-[10px] text-[#B8B8B8] flex items-center justify-between">
+                          <span>Architecture Verified</span>
+                          <span className="text-[#F59E0B]">2026 Release</span>
+                        </div>
+                      )}
 
                     </div>
                   </div>

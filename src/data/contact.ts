@@ -2,7 +2,7 @@ import { ContactData } from '../types/portfolio';
 
 export const contactData: ContactData = {
   email: "englamarmohammad@gmail.com", // Updated per user request
-  linkedInUrl: "https://www.linkedin.com", // Placeholder URL safely formatted
+  linkedInUrl: "https://www.linkedin.com/in/lamar-felemban",
   githubUrl: "https://github.com",
   resumePath: "/resume/lamar-resume.pdf",
   resumeFileName: "Lamar-Software-Engineering-Resume.pdf",

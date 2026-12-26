@@ -18,6 +18,7 @@ export const skillCategoriesData: SkillCategory[] = [
     category: "Mobile Development",
     iconName: "Smartphone",
     skills: [
+      "Swift (iOS)",
       "Flutter & Dart",
       "Responsive Mobile UI",
       "State Management",
@@ -81,6 +82,7 @@ export const skillCategoriesData: SkillCategory[] = [
 
 export const techStackData: TechnologyItem[] = [
   { name: "Flutter", category: "Mobile Framework", iconName: "Smartphone" },
+  { name: "Swift", category: "Language", iconName: "Smartphone" },
   { name: "Dart", category: "Language", iconName: "Code2" },
   { name: "Python", category: "Language", iconName: "Terminal" },
   { name: "Java", category: "Language", iconName: "Coffee" },

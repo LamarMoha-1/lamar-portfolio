@@ -28,7 +28,7 @@ export const projectsData: ProjectData[] = [
       "Customizable reminder schedules for periodic self-checkups"
     ],
     technologyStack: [
-      "Flutter",
+      "Swift",
       "FastAPI",
       "Firebase",
       "Python",
@@ -46,7 +46,7 @@ export const projectsData: ProjectData[] = [
     hasDetailsModal: true,
     architectureDiagram: {
       nodes: [
-        { label: "Flutter Mobile App", sub: "UI, Scan Session & Quality Gate" },
+        { label: "iOS App (Swift)", sub: "UI, Scan Session & Quality Gate" },
         { label: "FastAPI Gateway", sub: "Token Auth & API Routing" },
         { label: "AI Inference Engine", sub: "ResNet50 / Keras Pipeline" },
         { label: "Firebase / Storage", sub: "Firestore DB & Secured Media Storage" }
@@ -59,6 +59,69 @@ export const projectsData: ProjectData[] = [
         "5. Result record stored in Firestore with UID validation and returned to mobile app."
       ]
     }
+  },
+  {
+    id: "coop-voice-kiosk",
+    name: "Voice Assistant Kiosk",
+    category: "Flutter Kiosk Application",
+    priorityLabel: "CO-OP TRAINING — X-AXIS 3D",
+    shortDescription: "A voice-based AI assistant that runs on a tablet kiosk for a café client. Customers speak to it in Saudi Arabic, hear spoken replies, and share their feedback.",
+    lamarContributions: [
+      "Developed the Flutter kiosk app and connected it to a Supabase backend",
+      "Added on-device wake-word detection and tap-to-talk voice recording",
+      "Integrated the cloud speech-to-text, LLM, and text-to-speech pipeline"
+    ],
+    technologyStack: ["Flutter", "Dart", "Supabase", "sherpa-onnx", "ElevenLabs", "Android Studio"],
+    status: "featured",
+    githubUrl: null,
+    demoUrl: null,
+    hasDetailsModal: false,
+    technicalMatrix: [
+      { label: "CLIENT", value: "Flutter Tablet App", note: "Kiosk Mode & Wake Word" },
+      { label: "BACKEND", value: "Supabase", note: "PostgreSQL & Edge Functions" }
+    ]
+  },
+  {
+    id: "coop-bilingual-website",
+    name: "Bilingual Website & AI Chatbot Integration",
+    category: "Web Development & AI Integration",
+    priorityLabel: "CO-OP TRAINING — X-AXIS 3D",
+    shortDescription: "A live Arabic/English website for the company's AI venture, built by a small team, with an AI chat assistant connected through a secure server-side proxy.",
+    lamarContributions: [
+      "Developed bilingual interfaces with right-to-left and left-to-right support",
+      "Built the server-side proxy that connects the site to the team's chatbot service",
+      "Added per-visitor rate limiting, covered by 100+ automated tests"
+    ],
+    technologyStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "next-intl", "Netlify"],
+    status: "featured",
+    githubUrl: null,
+    demoUrl: null,
+    hasDetailsModal: false,
+    technicalMatrix: [
+      { label: "FRONTEND", value: "Next.js + TypeScript", note: "Arabic / English, RTL & LTR" },
+      { label: "AI INTEGRATION", value: "Server-Side Proxy", note: "Rate Limiting & Input Validation" }
+    ]
+  },
+  {
+    id: "coop-nursery-requirements",
+    name: "Remote Nursery App",
+    category: "Requirements Engineering",
+    priorityLabel: "CO-OP TRAINING — X-AXIS 3D",
+    shortDescription: "Requirements and an initial plan for an app that lets a nursery keep teaching remotely when children cannot attend in person.",
+    lamarContributions: [
+      "Conducted a site visit and interviewed the nursery director and children",
+      "Documented functional and non-functional requirements and reviewed them with the client",
+      "Prepared the initial development plan with phases and a timeline"
+    ],
+    technologyStack: ["Requirements Elicitation", "Stakeholder Interviews", "Project Planning"],
+    status: "in_progress",
+    githubUrl: null,
+    demoUrl: null,
+    hasDetailsModal: false,
+    technicalMatrix: [
+      { label: "ELICITATION", value: "Site Visit & Interviews", note: "Director & Children" },
+      { label: "DELIVERABLES", value: "Requirements & Initial Plan", note: "Reviewed with the Client" }
+    ]
   },
   {
     id: "selected-backend-project",

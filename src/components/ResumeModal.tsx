@@ -96,7 +96,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                 <span>{profileData.degree} — {profileData.university}</span>
               </div>
               <p>
-                Specializing in Backend REST APIs (FastAPI), System Architecture, Mobile Development (Flutter), Firebase, Supabase, and AI Inference Workflows.
+                Specializing in Backend REST APIs (FastAPI), System Architecture, Mobile Development (Swift, Flutter), Firebase, Supabase, and AI Inference Workflows.
               </p>
             </div>
           </div>
